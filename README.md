@@ -1,58 +1,27 @@
-Hi there, I'm a Data Enthusiast 👋
-📊 Turning Data into Insights, Driving Data-Driven Decisions
+Hi there, I'm a Data Engineering Enthusiast 👋
 
-I'm passionate about Data Analytics, Data Science, and Data Engineering. I enjoy exploring data, uncovering meaningful insights, and transforming raw information into actionable solutions for real-world problems.
+⚙️ Building Data Pipelines, Transforming Data into Value
 
-My goal is to continuously develop my technical and analytical skills while building practical projects that create value through data.
+I'm passionate about Data Engineering and enjoy exploring how data is collected, processed, stored, and transformed into valuable information. I'm continuously developing my technical skills and building practical projects to solve real-world data challenges.
 
 🚀 About Me
-🔍 Interested in Data Analytics, Data Science, and Data Engineering.
-🐍 Currently learning and improving my Python and SQL skills.
-📈 Exploring Data Visualization and Business Intelligence.
-🧠 Developing analytical thinking and problem-solving skills.
-🛠️ Building hands-on projects to strengthen my technical knowledge.
-🌱 Always learning, experimenting, and growing in the data field.
+
+I'm interested in Data Engineering, Big Data, and Cloud Technologies. Currently, I'm focusing on improving my Python and SQL skills, exploring database systems, ETL/ELT workflows, and data pipeline development. I enjoy learning new technologies, solving problems, and turning ideas into practical solutions.
+
 🛠️ Tech Stack & Tools
 
-Programming & Query Languages
+Python | SQL | Pandas | NumPy | MySQL | PostgreSQL | Git | GitHub | Jupyter Notebook | VS Code
 
-Python
-SQL
-
-Data Analysis & Visualization
-
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Power BI
-Microsoft Excel
-
-Tools & Platforms
-
-Git & GitHub
-Jupyter Notebook
-Visual Studio Code
 📂 Areas of Focus
 
-I'm currently focusing on developing practical skills through projects in:
+Data Pipeline Development | ETL/ELT Processes | Database Management | Data Warehousing | Data Processing | Big Data | Cloud Computing
 
-Data Cleaning & Data Preprocessing
-Exploratory Data Analysis (EDA)
-Data Visualization & Reporting
-SQL Database Management & Querying
-Business Intelligence & Dashboard Development
-Real-World Data Analytics Projects
 🎯 Career Goals
-Build a strong portfolio of practical Data Analytics projects.
-Master Python and SQL for data analysis.
-Strengthen statistical knowledge and analytical thinking.
-Develop effective data visualization and storytelling skills.
-Transform complex datasets into meaningful business insights.
-Grow into a professional Data Analyst and Data Specialist.
-📫 Connect With Me
-Email: lehoanghuy08.work@gmail.com
 
-⭐ "Data is valuable, but the insights we uncover from it make the difference."
+My goal is to become a professional Data Engineer by building real-world projects, strengthening my programming and database skills, and developing efficient, scalable data pipelines using modern data technologies.
+
+📫 Connect With Me
+
+Email: lehoanghuy08.work@gmail.com
 
 Thanks for visiting my profile! Feel free to explore my repositories and connect with me. 🚀
